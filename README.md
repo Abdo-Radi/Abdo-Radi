@@ -28,12 +28,6 @@ I am a software engineer who blends the analytical precision of a **Physics back
 
 ---
 
-### 📈 GitHub Stats
-![Abdellah's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME_HERE&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME_HERE&layout=compact&theme=radical)
-
----
-
 ### 📫 Let's Connect
-* **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+* **LinkedIn:** [https://www.linkedin.com/in/abdellah-radi/](https://linkedin.com/in/your-profile)
 * **Location:** Morocco 🇲🇦
